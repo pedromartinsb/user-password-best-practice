@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: user-password
+
+security:
+  password:
+    min-length: 8
+    max-length: 128
+    require-lowercase: true
+    require-uppercase: true
+    require-digit: true
+    require-symbol: true
+    allow-whitespace: false
+    block-breached: true
